@@ -1,102 +1,22 @@
-# Career Advisor Application
+# Tokenization Methods Comparative Analysis
 
-## Project Description
-The **Career Advisor Application** is a set of AI-powered tools designed to assist job seekers in enhancing their job application materials. Leveraging the capabilities of both OpenAI and Anthropic (Claude) APIs, the application includes functionality to improve resumes, generate cover letters, and provide personalized career advice—helping users stand out in a competitive job market.
+This project compares NLTK, spaCy, BERT, and XLNet tokenizers for natural language processing tasks. It aims to demonstrate a practical understanding of different tokenization approaches.
 
-## Project Structure
-The project consists of the following files:
-```
-Github Auto Post/
-├── career_advisor.py        # Main script for Career Advisor functionality
-├── cover_letter.py          # Tool to generate cover letters
-├── gradio_demo.py           # Demo application using Gradio
-├── Quick Start Guide - Windows.pdf # PDF guide for Windows setup
-├── resume_polisher.py       # Tool to polish resumes
-├── test_setup.py            # Script to verify environment setup
-```
+## Purpose and Main Features
 
-## Main Features and Purpose
-1. **Resume Polisher**: Enhance and polish your resume based on specific job descriptions.
-2. **Cover Letter Generator**: Create tailored cover letters for different job applications.
-3. **Career Advisor**: Provide personalized advice to improve your career path and application strategy.
-4. **Multi-API Support**: Utilize both OpenAI and Claude APIs to ensure flexibility and the best results based on user preference.
+The main purpose of this project is to provide a performance comparison of 4 tokenization methods, analyze token count, frequency, and offer real-world use cases and recommendations.
 
-## Key Files and Their Roles
-- **career_advisor.py**: Implements the core functionality for the career advisor, enabling users to receive tailored advice.
-- **cover_letter.py**: Contains the logic to generate customized cover letters based on the user's input.
-- **gradio_demo.py**: A demo interface for testing and displaying functionalities using the Gradio framework.
-- **Quick Start Guide - Windows.pdf**: A comprehensive guide for setting up the application on Windows platforms.
-- **resume_polisher.py**: Provides features to enhance and refine user resumes for job applications.
-- **test_setup.py**: A utility script that checks if the required Python version and packages are correctly installed.
+## File Structure
+- `Tokenization_Comparison_Analysis.ipynb`: Jupyter notebook containing the analysis
+- `README.md`: Markdown file providing an overview of the project
 
-## Installation & Setup Instructions
-To set up the Career Advisor Application, follow these steps:
+## Key Functions/Classes
+- The notebook contains code cells that install and import all required libraries for the analysis
+- It includes sections for performance comparison, token count analysis, frequency analysis, and real-world use cases
 
-### Prerequisites
-- Ensure you have Python 3.8 or higher installed on your machine.
-- Install [Git](https://git-scm.com/) and [Gradio](https://gradio.app/) requirements.
+## Usage Instructions
+1. Clone this repository to your local machine
+2. Open `Tokenization_Comparison_Analysis.ipynb` using Jupyter Notebook or JupyterLab
+3. Follow the instructions and run the code cells to see the analysis results.
 
-### Step-by-Step Guide
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/yourusername/career_advisor.git
-   cd career_advisor
-   ```
-
-2. **Set Up Virtual Environment** (optional but recommended):
-   ```bash
-   python -m venv .venv
-   ```
-
-3. **Activate the Virtual Environment**:
-   - On Windows:
-     ```bash
-     .venv\Scripts\Activate.ps1
-     ```
-   - On macOS/Linux:
-     ```bash
-     source .venv/bin/activate
-     ```
-
-4. **Install Required Packages**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. **Create a `.env` File**: Include your API keys in a `.env` file:
-   ```plaintext
-   OPENAI_API_KEY=your_openai_api_key
-   ANTHROPIC_API_KEY=your_anthropic_api_key
-   ```
-
-### Running the Application
-- Launch the Gradio interface for the career advisor application by running:
-  ```bash
-  python career_advisor.py
-  ```
-
-## Usage Examples
-1. **Polish a Resume**:
-   ```python
-   polish_resume_openai(position_name="Software Engineer", resume_content="Previous experience in software development...")
-   ```
-
-2. **Generate a Cover Letter**:
-   ```python
-   generate_cover_letter_openai(company_name="Tech Corp", position_name="Data Scientist", job_description="Seeking a skilled data scientist...")
-   ```
-
-3. **Get Career Advice**:
-   ```python
-   generate_career_advice_openai(position_applied="Software Developer", job_description="A position requiring...")
-   ```
-
-By utilizing these tools, users can significantly improve their job application materials and receive valuable insights tailored to their career aspirations.
-
----
-
-### License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-### Contributing
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to contribute to this project.
+Note: Make sure you have Python and Jupyter installed on your system to run the notebook.
